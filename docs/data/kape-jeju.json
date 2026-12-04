@@ -1,77 +1,72 @@
 {
   "source": "축산물품질평가원",
   "scope": "제주 돼지도체 등급별 경락가격",
-  "date": "20261203",
+  "date": "20261204",
   "skinYn": "Y",
   "rows": [
     {
       "gradeCode": "1",
       "gradeName": "1+",
-      "totPrice": "6240",
-      "totCnt": "240",
-      "publicTotPrice": "6053",
-      "publicTotCnt": "203",
-      "blackTotPrice": "7274",
-      "blackTotCnt": "37"
+      "totPrice": "6059",
+      "totCnt": "274",
+      "publicTotPrice": "6012",
+      "publicTotCnt": "265",
+      "blackTotPrice": "7453",
+      "blackTotCnt": "9"
     },
     {
       "gradeCode": "2",
       "gradeName": "1",
-      "totPrice": "6168",
-      "totCnt": "262",
-      "publicTotPrice": "6023",
-      "publicTotCnt": "226",
-      "blackTotPrice": "7074",
-      "blackTotCnt": "36"
+      "totPrice": "6068",
+      "totCnt": "309",
+      "publicTotPrice": "5970",
+      "publicTotCnt": "287",
+      "blackTotPrice": "7375",
+      "blackTotCnt": "22"
     },
     {
       "gradeCode": "3",
       "gradeName": "2",
-      "totPrice": "6008",
-      "totCnt": "520",
-      "publicTotPrice": "5810",
-      "publicTotCnt": "417",
-      "blackTotPrice": "6798",
-      "blackTotCnt": "103"
+      "totPrice": "6084",
+      "totCnt": "370",
+      "publicTotPrice": "5831",
+      "publicTotCnt": "301",
+      "blackTotPrice": "7244",
+      "blackTotCnt": "69"
     },
     {
       "gradeCode": "E",
       "gradeName": "등외",
-      "totPrice": "2639",
-      "totCnt": "44",
-      "publicTotPrice": "2320",
-      "publicTotCnt": "36",
-      "blackTotPrice": "5046",
-      "blackTotCnt": "8"
+      "totPrice": "4605",
+      "totCnt": "10",
+      "publicTotPrice": "4618",
+      "publicTotCnt": "8",
+      "blackTotPrice": "4552",
+      "blackTotCnt": "2"
     },
     {
       "gradeCode": "ST",
       "gradeName": "E제외",
-      "totPrice": "6108",
-      "totCnt": "1022",
-      "publicTotPrice": "5931",
-      "publicTotCnt": "846",
-      "blackTotPrice": "6963",
-      "blackTotCnt": "176"
+      "totPrice": "6071",
+      "totCnt": "953",
+      "publicTotPrice": "5937",
+      "publicTotCnt": "853",
+      "blackTotPrice": "7296",
+      "blackTotCnt": "100"
     },
     {
       "gradeCode": "SU",
-      "gradeName": "모돈",
-      "totPrice": "1882",
-      "totCnt": "9",
-      "publicTotCnt": "0",
-      "blackTotPrice": "1882",
-      "blackTotCnt": "9"
+      "gradeName": "모돈"
     },
     {
       "gradeCode": "T",
       "gradeName": "평균",
-      "totPrice": "5926",
-      "totCnt": "1066",
-      "publicTotPrice": "5729",
-      "publicTotCnt": "882",
-      "blackTotPrice": "6893",
-      "blackTotCnt": "184"
+      "totPrice": "6058",
+      "totCnt": "963",
+      "publicTotPrice": "5927",
+      "publicTotCnt": "861",
+      "blackTotPrice": "7247",
+      "blackTotCnt": "102"
     }
   ],
   "status": "ok"
