@@ -1,8 +1,8 @@
 {
   "source": "기상청 단기예보 조회서비스",
   "baseDate": "20261207",
-  "baseTime": "0500",
-  "updatedAt": "2026-12-07T06:45:08.553148+09:00",
+  "baseTime": "1100",
+  "updatedAt": "2026-12-07T12:16:01.331795+09:00",
   "regions": [
     {
       "region": "서울특별시",
@@ -20,10 +20,21 @@
       "forecastDate": "20261207",
       "nx": 98,
       "ny": 76,
-      "tempMin": 14.0,
+      "tempMin": 16.0,
       "tempMax": 17.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
       "humidityMax": 90.0,
+      "rainProbabilityMax": 60.0
+    },
+    {
+      "region": "대구광역시",
+      "forecastDate": "20261207",
+      "nx": 89,
+      "ny": 90,
+      "tempMin": 14.0,
+      "tempMax": 14.0,
+      "diurnalRange": 0.0,
+      "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },
     {
@@ -38,24 +49,24 @@
       "rainProbabilityMax": 60.0
     },
     {
-      "region": "대구광역시",
-      "forecastDate": "20261207",
-      "nx": 89,
-      "ny": 90,
-      "tempMin": 12.0,
-      "tempMax": 14.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0
-    },
-    {
       "region": "광주광역시",
       "forecastDate": "20261207",
       "nx": 58,
       "ny": 74,
-      "tempMin": 14.0,
+      "tempMin": 16.0,
       "tempMax": 17.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
+      "humidityMax": 95.0,
+      "rainProbabilityMax": 60.0
+    },
+    {
+      "region": "울산광역시",
+      "forecastDate": "20261207",
+      "nx": 102,
+      "ny": 84,
+      "tempMin": 15.0,
+      "tempMax": 16.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },
@@ -71,24 +82,13 @@
       "rainProbabilityMax": 60.0
     },
     {
-      "region": "울산광역시",
-      "forecastDate": "20261207",
-      "nx": 102,
-      "ny": 84,
-      "tempMin": 13.0,
-      "tempMax": 16.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0
-    },
-    {
       "region": "대전광역시",
       "forecastDate": "20261207",
       "nx": 67,
       "ny": 100,
-      "tempMin": 12.0,
+      "tempMin": 13.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },
@@ -101,7 +101,7 @@
       "tempMax": 14.0,
       "diurnalRange": 3.0,
       "humidityMax": 90.0,
-      "rainProbabilityMax": 70.0
+      "rainProbabilityMax": 60.0
     },
     {
       "region": "강원특별자치도",
@@ -130,9 +130,9 @@
       "forecastDate": "20261207",
       "nx": 68,
       "ny": 100,
-      "tempMin": 12.0,
+      "tempMin": 13.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },
@@ -163,9 +163,9 @@
       "forecastDate": "20261207",
       "nx": 89,
       "ny": 91,
-      "tempMin": 12.0,
+      "tempMin": 14.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },
@@ -174,9 +174,9 @@
       "forecastDate": "20261207",
       "nx": 91,
       "ny": 77,
-      "tempMin": 13.0,
+      "tempMin": 14.0,
       "tempMax": 16.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0
     },

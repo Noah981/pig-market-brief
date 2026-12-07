@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T06:45:08.553148+09:00",
-  "generatedAt": "2026-12-07T06:45:37.406071+09:00",
+  "updatedAt": "2026-12-07T12:16:01.331795+09:00",
+  "generatedAt": "2026-12-07T12:16:26.072673+09:00",
   "scope": "대한민국 전역 · 제주 포함",
   "weatherSource": "기상청 단기예보 조회서비스",
   "regions": [
@@ -37,10 +37,38 @@
       "forecastDate": "20261207",
       "nx": 98,
       "ny": 76,
-      "tempMin": 14.0,
+      "tempMin": 16.0,
       "tempMax": 17.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
       "humidityMax": 90.0,
+      "rainProbabilityMax": 60.0,
+      "riskFactors": [
+        "고습",
+        "강수 가능성"
+      ],
+      "farmChecks": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
+      ],
+      "top3": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+      ]
+    },
+    {
+      "region": "대구광역시",
+      "forecastDate": "20261207",
+      "nx": 89,
+      "ny": 90,
+      "tempMin": 14.0,
+      "tempMax": 14.0,
+      "diurnalRange": 0.0,
+      "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -89,13 +117,13 @@
       ]
     },
     {
-      "region": "대구광역시",
+      "region": "광주광역시",
       "forecastDate": "20261207",
-      "nx": 89,
-      "ny": 90,
-      "tempMin": 12.0,
-      "tempMax": 14.0,
-      "diurnalRange": 2.0,
+      "nx": 58,
+      "ny": 74,
+      "tempMin": 16.0,
+      "tempMax": 17.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -117,13 +145,13 @@
       ]
     },
     {
-      "region": "광주광역시",
+      "region": "울산광역시",
       "forecastDate": "20261207",
-      "nx": 58,
-      "ny": 74,
-      "tempMin": 14.0,
-      "tempMax": 17.0,
-      "diurnalRange": 3.0,
+      "nx": 102,
+      "ny": 84,
+      "tempMin": 15.0,
+      "tempMax": 16.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -173,41 +201,13 @@
       ]
     },
     {
-      "region": "울산광역시",
-      "forecastDate": "20261207",
-      "nx": 102,
-      "ny": 84,
-      "tempMin": 13.0,
-      "tempMax": 16.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0,
-      "riskFactors": [
-        "고습",
-        "강수 가능성"
-      ],
-      "farmChecks": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
-        "우수 유입·배수로 확인",
-        "사료빈·사료 이송라인 누수 점검",
-        "출입구 소독시설과 차량 동선 확인"
-      ],
-      "top3": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
-      ]
-    },
-    {
       "region": "대전광역시",
       "forecastDate": "20261207",
       "nx": 67,
       "ny": 100,
-      "tempMin": 12.0,
+      "tempMin": 13.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -237,7 +237,7 @@
       "tempMax": 14.0,
       "diurnalRange": 3.0,
       "humidityMax": 90.0,
-      "rainProbabilityMax": 70.0,
+      "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
         "강수 가능성"
@@ -317,9 +317,9 @@
       "forecastDate": "20261207",
       "nx": 68,
       "ny": 100,
-      "tempMin": 12.0,
+      "tempMin": 13.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -401,9 +401,9 @@
       "forecastDate": "20261207",
       "nx": 89,
       "ny": 91,
-      "tempMin": 12.0,
+      "tempMin": 14.0,
       "tempMax": 15.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -429,9 +429,9 @@
       "forecastDate": "20261207",
       "nx": 91,
       "ny": 77,
-      "tempMin": 13.0,
+      "tempMin": 14.0,
       "tempMax": 16.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
