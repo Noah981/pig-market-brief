@@ -5,12 +5,12 @@
     "ped": {
       "source": "KAHIS 법정가축전염병 발생통계",
       "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrnc.do",
-      "checkedAt": "2026-12-09T23:52:37.823593+09:00",
+      "checkedAt": "2026-12-10T01:22:53.707404+09:00",
       "basis": "발생일 기준 시도별 집계 · 농장별 위치 미공개",
       "periods": {
         "30": {
-          "from": "2026-11-09",
-          "to": "2026-12-09",
+          "from": "2026-11-10",
+          "to": "2026-12-10",
           "farmCount": 2,
           "animalCount": 152,
           "regions": [
@@ -186,8 +186,8 @@
           ]
         },
         "90": {
-          "from": "2026-09-10",
-          "to": "2026-12-09",
+          "from": "2026-09-11",
+          "to": "2026-12-10",
           "farmCount": 14,
           "animalCount": 795,
           "regions": [
@@ -537,8 +537,8 @@
           ]
         },
         "180": {
-          "from": "2026-06-12",
-          "to": "2026-12-09",
+          "from": "2026-06-13",
+          "to": "2026-12-10",
           "farmCount": 23,
           "animalCount": 921,
           "regions": [
@@ -1149,10 +1149,10 @@
           ]
         },
         "365": {
-          "from": "2025-12-09",
-          "to": "2026-12-09",
-          "farmCount": 109,
-          "animalCount": 9986,
+          "from": "2025-12-10",
+          "to": "2026-12-10",
+          "farmCount": 108,
+          "animalCount": 9961,
           "regions": [
             {
               "province": "서울특별시",
@@ -1211,8 +1211,8 @@
             },
             {
               "province": "전북특별자치도",
-              "animalCount": 4081,
-              "farmCount": 18
+              "animalCount": 4056,
+              "farmCount": 17
             },
             {
               "province": "전라남도",
@@ -1238,8 +1238,8 @@
           "months": [
             {
               "month": "202512",
-              "animalCount": 493,
-              "farmCount": 8,
+              "animalCount": 468,
+              "farmCount": 7,
               "regions": [
                 {
                   "province": "서울특별시",
@@ -1298,8 +1298,8 @@
                 },
                 {
                   "province": "전북특별자치도",
-                  "animalCount": 405,
-                  "farmCount": 3
+                  "animalCount": 380,
+                  "farmCount": 2
                 },
                 {
                   "province": "전라남도",
@@ -2289,42 +2289,8 @@
   "coverageVerified": true,
   "asfDisclosureVerified": true,
   "coverageScope": "KAHIS 공개 발생 목록 최근 366일 전체 페이지 조회(ASF·구제역·PRRS, 구제역 우제류 포함) + 올해·전년 ASF 및 구제역 공표자료 대조; PED KAHIS 시도별 통계; 해외 WOAH 아프리카 통보 (세계 전체 집계 아님)",
-  "updatedAt": "2026-12-09T23:55:15.387611+09:00",
+  "updatedAt": "2026-12-10T01:25:24.215469+09:00",
   "items": [
-    {
-      "id": "MAFRA-FMD-TABLE|2026-10|5",
-      "disease": "구제역",
-      "countryCode": "KR",
-      "source": "농림축산식품부 구제역 발생현황 정보공개",
-      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상북도 예천군 구제역 공식 발생",
-      "province": "경상북도",
-      "cityCounty": "예천군",
-      "region": "경상북도 예천군",
-      "occurrenceDate": "2026-10-03",
-      "announcementDate": "2026-12-03",
-      "livestockType": "소",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "MAFRA-FMD-TABLE|2026-10|6",
-      "disease": "구제역",
-      "countryCode": "KR",
-      "source": "농림축산식품부 구제역 발생현황 정보공개",
-      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "인천광역시 강화군 구제역 공식 발생",
-      "province": "인천광역시",
-      "cityCounty": "강화군",
-      "region": "인천광역시 강화군",
-      "occurrenceDate": "2026-10-28",
-      "announcementDate": "2026-12-03",
-      "livestockType": "소",
-      "locationPrecision": "cityCounty"
-    },
     {
       "id": "MAFRA-FMD-TABLE|2026-09|1",
       "disease": "구제역",
@@ -2391,23 +2357,6 @@
       "occurrenceDate": "2026-09-19",
       "announcementDate": "2026-12-03",
       "livestockType": "소",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "MAFRA-FMD-TABLE|2026-12|12",
-      "disease": "구제역",
-      "countryCode": "KR",
-      "source": "농림축산식품부 구제역 발생현황 정보공개",
-      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경기도 안성시 구제역 공식 발생",
-      "province": "경기도",
-      "cityCounty": "안성시",
-      "region": "경기도 안성시",
-      "occurrenceDate": "2026-12-01",
-      "announcementDate": "2026-12-03",
-      "livestockType": "돼지",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2493,6 +2442,57 @@
       "occurrenceDate": "2026-11-29",
       "announcementDate": "2026-12-03",
       "livestockType": "소",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "MAFRA-FMD-TABLE|2026-10|5",
+      "disease": "구제역",
+      "countryCode": "KR",
+      "source": "농림축산식품부 구제역 발생현황 정보공개",
+      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상북도 예천군 구제역 공식 발생",
+      "province": "경상북도",
+      "cityCounty": "예천군",
+      "region": "경상북도 예천군",
+      "occurrenceDate": "2026-10-03",
+      "announcementDate": "2026-12-03",
+      "livestockType": "소",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "MAFRA-FMD-TABLE|2026-10|6",
+      "disease": "구제역",
+      "countryCode": "KR",
+      "source": "농림축산식품부 구제역 발생현황 정보공개",
+      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "인천광역시 강화군 구제역 공식 발생",
+      "province": "인천광역시",
+      "cityCounty": "강화군",
+      "region": "인천광역시 강화군",
+      "occurrenceDate": "2026-10-28",
+      "announcementDate": "2026-12-03",
+      "livestockType": "소",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "MAFRA-FMD-TABLE|2026-12|12",
+      "disease": "구제역",
+      "countryCode": "KR",
+      "source": "농림축산식품부 구제역 발생현황 정보공개",
+      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/582496/artclView.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경기도 안성시 구제역 공식 발생",
+      "province": "경기도",
+      "cityCounty": "안성시",
+      "region": "경기도 안성시",
+      "occurrenceDate": "2026-12-01",
+      "announcementDate": "2026-12-03",
+      "livestockType": "돼지",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2598,23 +2598,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "MAFRA-FMD-TABLE|2026-01|1",
-      "disease": "구제역",
-      "countryCode": "KR",
-      "source": "농림축산식품부 구제역 발생현황 정보공개",
-      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/577155/artclView.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "인천광역시 강화군 구제역 공식 발생",
-      "province": "인천광역시",
-      "cityCounty": "강화군",
-      "region": "인천광역시 강화군",
-      "occurrenceDate": "2026-01-30",
-      "announcementDate": "2026-02-28",
-      "livestockType": "한육우",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "MAFRA-FMD-TABLE|2026-02|2",
       "disease": "구제역",
       "countryCode": "KR",
@@ -2649,6 +2632,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "MAFRA-FMD-TABLE|2026-01|1",
+      "disease": "구제역",
+      "countryCode": "KR",
+      "source": "농림축산식품부 구제역 발생현황 정보공개",
+      "sourceUrl": "https://www.mafra.go.kr/bbs/FMD-AI2/389/577155/artclView.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "인천광역시 강화군 구제역 공식 발생",
+      "province": "인천광역시",
+      "cityCounty": "강화군",
+      "region": "인천광역시 강화군",
+      "occurrenceDate": "2026-01-30",
+      "announcementDate": "2026-02-28",
+      "livestockType": "한육우",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|b36ded5a21d1991c44e87125435da06dc95bf29eb87395e07efb84e18a9399a9",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -2663,40 +2663,6 @@
       "occurrenceDate": "2026-11-13",
       "diagnosisDate": "2026-11-13",
       "livestockType": "돼지-종돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|208a1540a39fa075d96b9f2294db831c91e9df9353e193d295ebfbe164fca3de",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 산청군 PRRS",
-      "region": "경상남도 산청군",
-      "province": "경상남도",
-      "cityCounty": "산청군",
-      "occurrenceDate": "2026-11-10",
-      "diagnosisDate": "2026-11-10",
-      "livestockType": "돼지-비육돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|11f1b11a8f46d55724c3af8737155302fc33766bda37a5c9fdc6a88823c89f4d",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 산청군 PRRS",
-      "region": "경상남도 산청군",
-      "province": "경상남도",
-      "cityCounty": "산청군",
-      "occurrenceDate": "2026-11-10",
-      "diagnosisDate": "2026-11-10",
-      "livestockType": "돼지-흑돼지",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2734,6 +2700,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "KAHIS|00940052aea3f93655191cebf2e1d6d56cb59fecbc8d779b32caf4096ee155d3",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 사천시 PRRS",
+      "region": "경상남도 사천시",
+      "province": "경상남도",
+      "cityCounty": "사천시",
+      "occurrenceDate": "2026-10-28",
+      "diagnosisDate": "2026-10-28",
+      "livestockType": "돼지-비분류",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|c36a01d28176ffb55a5fb7d655b1fb8fa2d8bc4e2f0f7c43fd6f89729c4f1f74",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -2768,23 +2751,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|8c00155b01a6fac012337bea3e855ec6d30a306239684467e0571c187e2f884e",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 고성군 PRRS",
-      "region": "경상남도 고성군",
-      "province": "경상남도",
-      "cityCounty": "고성군",
-      "occurrenceDate": "2026-10-23",
-      "diagnosisDate": "2026-10-23",
-      "livestockType": "돼지-모돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|c13513fd67501b00673498256eded58058a0920c87063ed0d0a0e74d71d0d7a1",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -2802,7 +2768,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|d851bc998f886b1e6ea4f83d81c7a6fabb9f65ca6cf05ccea209d64ce4004726",
+      "id": "KAHIS|8c00155b01a6fac012337bea3e855ec6d30a306239684467e0571c187e2f884e",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -2816,57 +2782,6 @@
       "occurrenceDate": "2026-10-23",
       "diagnosisDate": "2026-10-23",
       "livestockType": "돼지-모돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|cc25dcd70a310516f9b29273e52b09f3bb2cf8929f33da3ca608fb4141d01a96",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 고성군 PRRS",
-      "region": "경상남도 고성군",
-      "province": "경상남도",
-      "cityCounty": "고성군",
-      "occurrenceDate": "2026-10-23",
-      "diagnosisDate": "2026-10-23",
-      "livestockType": "돼지-일반",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|1a589615051776ab41d2a3e9ff1bc422ef35f19378bfe564f0f1f246334bb44c",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 고성군 PRRS",
-      "region": "경상남도 고성군",
-      "province": "경상남도",
-      "cityCounty": "고성군",
-      "occurrenceDate": "2026-10-23",
-      "diagnosisDate": "2026-10-23",
-      "livestockType": "돼지-일반",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|0b7bd8cbacde5b1a452a178bea0372219ea9adfbb3dac2b4d44636297fbb32d1",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 고성군 PRRS",
-      "region": "경상남도 고성군",
-      "province": "경상남도",
-      "cityCounty": "고성군",
-      "occurrenceDate": "2026-10-23",
-      "diagnosisDate": "2026-10-23",
-      "livestockType": "돼지-비육돈",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2887,7 +2802,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|288862e63aa98c0193c1e2cdd2493678b50d9ece8d4f9cabae2870b7f2561ab2",
+      "id": "KAHIS|0b7bd8cbacde5b1a452a178bea0372219ea9adfbb3dac2b4d44636297fbb32d1",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -2898,9 +2813,60 @@
       "region": "경상남도 고성군",
       "province": "경상남도",
       "cityCounty": "고성군",
-      "occurrenceDate": "2026-10-22",
-      "diagnosisDate": "2026-10-22",
+      "occurrenceDate": "2026-10-23",
+      "diagnosisDate": "2026-10-23",
       "livestockType": "돼지-비육돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|1a589615051776ab41d2a3e9ff1bc422ef35f19378bfe564f0f1f246334bb44c",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 고성군 PRRS",
+      "region": "경상남도 고성군",
+      "province": "경상남도",
+      "cityCounty": "고성군",
+      "occurrenceDate": "2026-10-23",
+      "diagnosisDate": "2026-10-23",
+      "livestockType": "돼지-일반",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|cc25dcd70a310516f9b29273e52b09f3bb2cf8929f33da3ca608fb4141d01a96",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 고성군 PRRS",
+      "region": "경상남도 고성군",
+      "province": "경상남도",
+      "cityCounty": "고성군",
+      "occurrenceDate": "2026-10-23",
+      "diagnosisDate": "2026-10-23",
+      "livestockType": "돼지-일반",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|d851bc998f886b1e6ea4f83d81c7a6fabb9f65ca6cf05ccea209d64ce4004726",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 고성군 PRRS",
+      "region": "경상남도 고성군",
+      "province": "경상남도",
+      "cityCounty": "고성군",
+      "occurrenceDate": "2026-10-23",
+      "diagnosisDate": "2026-10-23",
+      "livestockType": "돼지-모돈",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2938,23 +2904,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|c172e2fcfff5c08f72bc432c9a97e732f7d5b8221d911f0b4f20bdc6b55074b1",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 진주시 PRRS",
-      "region": "경상남도 진주시",
-      "province": "경상남도",
-      "cityCounty": "진주시",
-      "occurrenceDate": "2026-10-20",
-      "diagnosisDate": "2026-10-20",
-      "livestockType": "돼지-비육돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|d723db518b41fb720c8640e7ed64f7fe1c83861fba76e23dcb86a6f5534ca812",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -2969,6 +2918,23 @@
       "occurrenceDate": "2026-10-20",
       "diagnosisDate": "2026-10-20",
       "livestockType": "돼지-일반",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|c172e2fcfff5c08f72bc432c9a97e732f7d5b8221d911f0b4f20bdc6b55074b1",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 진주시 PRRS",
+      "region": "경상남도 진주시",
+      "province": "경상남도",
+      "cityCounty": "진주시",
+      "occurrenceDate": "2026-10-20",
+      "diagnosisDate": "2026-10-20",
+      "livestockType": "돼지-비육돈",
       "locationPrecision": "cityCounty"
     },
     {
@@ -2989,23 +2955,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|b6bb55fb4477ccf767a1e8726451246f651b8e8c66a02448aec055299be6d563",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "대구광역시 군위군 PRRS",
-      "region": "대구광역시 군위군",
-      "province": "대구광역시",
-      "cityCounty": "군위군",
-      "occurrenceDate": "2026-10-15",
-      "diagnosisDate": "2026-10-15",
-      "livestockType": "돼지-비육돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|1661fbac4203434bbf39b79b46659a098b4d5de4582f019cef53ba278c8c29d7",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3017,6 +2966,23 @@
       "region": "경상남도 고성군",
       "province": "경상남도",
       "cityCounty": "고성군",
+      "occurrenceDate": "2026-10-15",
+      "diagnosisDate": "2026-10-15",
+      "livestockType": "돼지-비육돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|b6bb55fb4477ccf767a1e8726451246f651b8e8c66a02448aec055299be6d563",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "대구광역시 군위군 PRRS",
+      "region": "대구광역시 군위군",
+      "province": "대구광역시",
+      "cityCounty": "군위군",
       "occurrenceDate": "2026-10-15",
       "diagnosisDate": "2026-10-15",
       "livestockType": "돼지-비육돈",
@@ -3054,23 +3020,6 @@
       "occurrenceDate": "2026-10-13",
       "diagnosisDate": "2026-10-20",
       "livestockType": "돼지-비분류",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|f3d06a9d400add0d725df01f937964faa070fcc54bea9238e4d41e445fd716cc",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "대구광역시 군위군 PRRS",
-      "region": "대구광역시 군위군",
-      "province": "대구광역시",
-      "cityCounty": "군위군",
-      "occurrenceDate": "2026-10-12",
-      "diagnosisDate": "2026-10-12",
-      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3176,6 +3125,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "KAHIS|aedf395638956c19288b603579568d32a5b45f9800c4cd88223b2b85274bb0de",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "제주특별자치도 서귀포시 PRRS",
+      "region": "제주특별자치도 서귀포시",
+      "province": "제주특별자치도",
+      "cityCounty": "서귀포시",
+      "occurrenceDate": "2026-10-12",
+      "diagnosisDate": "2026-10-12",
+      "livestockType": "돼지-일반",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|54deeb4785033d1ef9289957555568c99e3c49cfeb2d72c3d864579c9764ce78",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3228,23 +3194,6 @@
     },
     {
       "id": "KAHIS|09c0c64dde21fb44cb13d3886289d178fc41018f2964f74ddbf4bfde176afc80",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "전남광주통합특별시 해남군 PRRS",
-      "region": "전남광주통합특별시 해남군",
-      "province": "전남광주통합특별시",
-      "cityCounty": "해남군",
-      "occurrenceDate": "2026-10-01",
-      "diagnosisDate": "2026-10-01",
-      "livestockType": "돼지-일반",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|055dcbfaf7f6cdbef469a5bf6bcdd37a56186369cc579372e032fc71ceab0595",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -3363,23 +3312,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|3c0019c1c9f8c68a229da62ddd757aee14fdc07b69c9815fc81d8e7526cc790d",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "제주특별자치도 서귀포시 PRRS",
-      "region": "제주특별자치도 서귀포시",
-      "province": "제주특별자치도",
-      "cityCounty": "서귀포시",
-      "occurrenceDate": "2026-09-15",
-      "diagnosisDate": "2026-09-15",
-      "livestockType": "돼지-삼원교잡",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|624b8e1da77366a660e9cdfb8db0c15c02fd3739239759418f9a1313deedae93",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3394,6 +3326,23 @@
       "occurrenceDate": "2026-09-15",
       "diagnosisDate": "2026-09-15",
       "livestockType": "돼지-육성돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|3c0019c1c9f8c68a229da62ddd757aee14fdc07b69c9815fc81d8e7526cc790d",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "제주특별자치도 서귀포시 PRRS",
+      "region": "제주특별자치도 서귀포시",
+      "province": "제주특별자치도",
+      "cityCounty": "서귀포시",
+      "occurrenceDate": "2026-09-15",
+      "diagnosisDate": "2026-09-15",
+      "livestockType": "돼지-삼원교잡",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3431,23 +3380,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|d9d610b4f96b378b34ff844efee05b1ecc6806fe0bf43e6f718114ce8955a243",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "제주특별자치도 서귀포시 PRRS",
-      "region": "제주특별자치도 서귀포시",
-      "province": "제주특별자치도",
-      "cityCounty": "서귀포시",
-      "occurrenceDate": "2026-09-04",
-      "diagnosisDate": "2026-09-04",
-      "livestockType": "돼지-일반",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|0b0b4634a30b32af089e19ab04fd9883465378737b1f1621e242dbe7cbef5b97",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3462,6 +3394,23 @@
       "occurrenceDate": "2026-09-04",
       "diagnosisDate": "2026-09-04",
       "livestockType": "돼지-종돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|d9d610b4f96b378b34ff844efee05b1ecc6806fe0bf43e6f718114ce8955a243",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "제주특별자치도 서귀포시 PRRS",
+      "region": "제주특별자치도 서귀포시",
+      "province": "제주특별자치도",
+      "cityCounty": "서귀포시",
+      "occurrenceDate": "2026-09-04",
+      "diagnosisDate": "2026-09-04",
+      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3567,23 +3516,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|3567fe5ea0da78ec28a9337a36090476175b4dd876695934c48615e0b25a81d1",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "경상남도 산청군 PRRS",
-      "region": "경상남도 산청군",
-      "province": "경상남도",
-      "cityCounty": "산청군",
-      "occurrenceDate": "2026-07-24",
-      "diagnosisDate": "2026-07-24",
-      "livestockType": "돼지-흑돼지",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|37f73024602cc8183e394d6059f3b63959432c03daacd362996b97b3db4cf941",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3598,6 +3530,23 @@
       "occurrenceDate": "2026-07-24",
       "diagnosisDate": "2026-07-24",
       "livestockType": "돼지-비육돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|3567fe5ea0da78ec28a9337a36090476175b4dd876695934c48615e0b25a81d1",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경상남도 산청군 PRRS",
+      "region": "경상남도 산청군",
+      "province": "경상남도",
+      "cityCounty": "산청군",
+      "occurrenceDate": "2026-07-24",
+      "diagnosisDate": "2026-07-24",
+      "livestockType": "돼지-흑돼지",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3737,6 +3686,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "KAHIS|14325b98c52e0903cfe217aa71c6aa23fa1a42a23fc49d95868b667196514e35",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "제주특별자치도 제주시 PRRS",
+      "region": "제주특별자치도 제주시",
+      "province": "제주특별자치도",
+      "cityCounty": "제주시",
+      "occurrenceDate": "2026-05-29",
+      "diagnosisDate": "2026-05-29",
+      "livestockType": "돼지-일반",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|9a4356b9381a3c15da140839cff1214f376bde5e37a6bcf73ea53ba8a3c9153b",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3751,23 +3717,6 @@
       "occurrenceDate": "2026-05-27",
       "diagnosisDate": "2026-06-10",
       "livestockType": "돼지-이유자돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|5b9db684a6825d9425e351e015fbe9ea29ee509a68cd4f74670f142da6ea269f",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "제주특별자치도 제주시 PRRS",
-      "region": "제주특별자치도 제주시",
-      "province": "제주특별자치도",
-      "cityCounty": "제주시",
-      "occurrenceDate": "2026-05-27",
-      "diagnosisDate": "2026-05-27",
-      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3788,7 +3737,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|af45578fc4c24129fbe2e27c607aa074a96bfedfa6f46fb857d6fd4f4327f515",
+      "id": "KAHIS|5b9db684a6825d9425e351e015fbe9ea29ee509a68cd4f74670f142da6ea269f",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -3799,8 +3748,8 @@
       "region": "제주특별자치도 제주시",
       "province": "제주특별자치도",
       "cityCounty": "제주시",
-      "occurrenceDate": "2026-05-26",
-      "diagnosisDate": "2026-05-26",
+      "occurrenceDate": "2026-05-27",
+      "diagnosisDate": "2026-05-27",
       "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
@@ -3819,6 +3768,23 @@
       "occurrenceDate": "2026-05-26",
       "diagnosisDate": "2026-05-26",
       "livestockType": "돼지-비육돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|af45578fc4c24129fbe2e27c607aa074a96bfedfa6f46fb857d6fd4f4327f515",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "제주특별자치도 제주시 PRRS",
+      "region": "제주특별자치도 제주시",
+      "province": "제주특별자치도",
+      "cityCounty": "제주시",
+      "occurrenceDate": "2026-05-26",
+      "diagnosisDate": "2026-05-26",
+      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3907,23 +3873,6 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|788a368f708d74b5edbbe5689bbbaf149eb5481089f44de15c080c7c3c565c12",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "전북특별자치도 부안군 PRRS",
-      "region": "전북특별자치도 부안군",
-      "province": "전북특별자치도",
-      "cityCounty": "부안군",
-      "occurrenceDate": "2026-05-19",
-      "diagnosisDate": "2026-05-19",
-      "livestockType": "돼지-종돈",
-      "locationPrecision": "cityCounty"
-    },
-    {
       "id": "KAHIS|89cbac4322c293578ddfafcdcb8f2c81f106f90633834b319493f181f3f7a51e",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3958,6 +3907,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "KAHIS|788a368f708d74b5edbbe5689bbbaf149eb5481089f44de15c080c7c3c565c12",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "전북특별자치도 부안군 PRRS",
+      "region": "전북특별자치도 부안군",
+      "province": "전북특별자치도",
+      "cityCounty": "부안군",
+      "occurrenceDate": "2026-05-19",
+      "diagnosisDate": "2026-05-19",
+      "livestockType": "돼지-종돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|3d9b21669d7d1073d4e7da5bc2b18f99255916fa267aa901cdf3445c1873c187",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -3972,6 +3938,23 @@
       "occurrenceDate": "2026-05-18",
       "diagnosisDate": "2026-05-18",
       "livestockType": "돼지-이유자돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
+      "id": "KAHIS|911456191c05969fe44d0d56cadb49308bf9308b80eea00f87835d81234cd221",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "경기도 포천시 PRRS",
+      "region": "경기도 포천시",
+      "province": "경기도",
+      "cityCounty": "포천시",
+      "occurrenceDate": "2026-05-14",
+      "diagnosisDate": "2026-05-29",
+      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -3992,19 +3975,19 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|911456191c05969fe44d0d56cadb49308bf9308b80eea00f87835d81234cd221",
+      "id": "KAHIS|d1bf6a3acbbaea9025af8b1abf68d35d65a750c7d5c243c5e02f5437878cb64a",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
       "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
       "evidenceLevel": "OFFICIAL",
       "status": "공식 발생",
-      "summary": "경기도 포천시 PRRS",
-      "region": "경기도 포천시",
-      "province": "경기도",
-      "cityCounty": "포천시",
+      "summary": "제주특별자치도 서귀포시 PRRS",
+      "region": "제주특별자치도 서귀포시",
+      "province": "제주특별자치도",
+      "cityCounty": "서귀포시",
       "occurrenceDate": "2026-05-14",
-      "diagnosisDate": "2026-05-29",
+      "diagnosisDate": "2026-05-14",
       "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
@@ -4026,19 +4009,19 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|d1bf6a3acbbaea9025af8b1abf68d35d65a750c7d5c243c5e02f5437878cb64a",
+      "id": "KAHIS|b1ebc3216e9db8e968a1361686751b9ac0e53064ac33f57e7a45811b9c6748df",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
       "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
       "evidenceLevel": "OFFICIAL",
       "status": "공식 발생",
-      "summary": "제주특별자치도 서귀포시 PRRS",
-      "region": "제주특별자치도 서귀포시",
+      "summary": "제주특별자치도 제주시 PRRS",
+      "region": "제주특별자치도 제주시",
       "province": "제주특별자치도",
-      "cityCounty": "서귀포시",
-      "occurrenceDate": "2026-05-14",
-      "diagnosisDate": "2026-05-14",
+      "cityCounty": "제주시",
+      "occurrenceDate": "2026-05-08",
+      "diagnosisDate": "2026-05-08",
       "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
@@ -4057,23 +4040,6 @@
       "occurrenceDate": "2026-05-08",
       "diagnosisDate": "2026-05-08",
       "livestockType": "돼지-삼원교잡",
-      "locationPrecision": "cityCounty"
-    },
-    {
-      "id": "KAHIS|b1ebc3216e9db8e968a1361686751b9ac0e53064ac33f57e7a45811b9c6748df",
-      "disease": "PRRS",
-      "countryCode": "KR",
-      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
-      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
-      "evidenceLevel": "OFFICIAL",
-      "status": "공식 발생",
-      "summary": "제주특별자치도 제주시 PRRS",
-      "region": "제주특별자치도 제주시",
-      "province": "제주특별자치도",
-      "cityCounty": "제주시",
-      "occurrenceDate": "2026-05-08",
-      "diagnosisDate": "2026-05-08",
-      "livestockType": "돼지-일반",
       "locationPrecision": "cityCounty"
     },
     {
@@ -4315,6 +4281,23 @@
       "locationPrecision": "cityCounty"
     },
     {
+      "id": "KAHIS|b672a023348242214c586438c5ab234f84cb93fc102d8f7a72fb1f7cb2180f20",
+      "disease": "PRRS",
+      "countryCode": "KR",
+      "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
+      "sourceUrl": "https://home.kahis.go.kr/home/lkntscrinfo/selectLkntsOccrrncList.do",
+      "evidenceLevel": "OFFICIAL",
+      "status": "공식 발생",
+      "summary": "강원특별자치도 횡성군 PRRS",
+      "region": "강원특별자치도 횡성군",
+      "province": "강원특별자치도",
+      "cityCounty": "횡성군",
+      "occurrenceDate": "2026-03-19",
+      "diagnosisDate": "2026-03-19",
+      "livestockType": "돼지-종돈",
+      "locationPrecision": "cityCounty"
+    },
+    {
       "id": "KAHIS|1a66f65f99bb7a646c404bd00e4c6baa8df3bbcaa85b25982b493df65c18ee56",
       "disease": "PRRS",
       "countryCode": "KR",
@@ -4468,7 +4451,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|5b12f054d509ec1fcb93809c383589264a7fcfdaa847954e6978f5276043af2d",
+      "id": "KAHIS|d46fd23ef47a2b9546867454cfeab9da9b59ba5a72e3fda4ddf7f48ed431d4ff",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -4485,7 +4468,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|d46fd23ef47a2b9546867454cfeab9da9b59ba5a72e3fda4ddf7f48ed431d4ff",
+      "id": "KAHIS|5b12f054d509ec1fcb93809c383589264a7fcfdaa847954e6978f5276043af2d",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -4553,7 +4536,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|c3016cd961eff24f1b3e96e0587d8bb4d33282d852f51b124e076312c71fee3e",
+      "id": "KAHIS|11b95719f7b6d411afcebbdfed7bd8a08c201420296994077f77f1344dbb166d",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
@@ -4570,7 +4553,7 @@
       "locationPrecision": "cityCounty"
     },
     {
-      "id": "KAHIS|11b95719f7b6d411afcebbdfed7bd8a08c201420296994077f77f1344dbb166d",
+      "id": "KAHIS|c3016cd961eff24f1b3e96e0587d8bb4d33282d852f51b124e076312c71fee3e",
       "disease": "PRRS",
       "countryCode": "KR",
       "source": "농림축산검역본부 KAHIS 가축전염병 발생현황",
