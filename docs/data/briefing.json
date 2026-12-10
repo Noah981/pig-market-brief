@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-10T01:22:01.889641+09:00",
-  "generatedAt": "2026-12-10T01:22:39.676841+09:00",
+  "updatedAt": "2026-12-10T15:43:23.424581+09:00",
+  "generatedAt": "2026-12-10T15:44:04.655985+09:00",
   "scope": "대한민국 전역 · 제주 포함",
   "weatherSource": "기상청 단기예보 조회서비스",
   "regions": [
     {
-      "region": "부산광역시",
+      "region": "서울특별시",
       "forecastDate": "20261210",
-      "nx": 98,
-      "ny": 76,
-      "tempMin": 8.0,
-      "tempMax": 11.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 85.0,
+      "nx": 60,
+      "ny": 127,
+      "tempMin": 5.0,
+      "tempMax": 6.0,
+      "diurnalRange": 1.0,
+      "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -40,7 +40,35 @@
       "tempMin": 6.0,
       "tempMax": 8.0,
       "diurnalRange": 2.0,
-      "humidityMax": 95.0,
+      "humidityMax": 90.0,
+      "rainProbabilityMax": 60.0,
+      "riskFactors": [
+        "고습",
+        "강수 가능성"
+      ],
+      "farmChecks": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
+      ],
+      "top3": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+      ]
+    },
+    {
+      "region": "부산광역시",
+      "forecastDate": "20261210",
+      "nx": 98,
+      "ny": 76,
+      "tempMin": 9.0,
+      "tempMax": 11.0,
+      "diurnalRange": 2.0,
+      "humidityMax": 85.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -65,66 +93,10 @@
       "forecastDate": "20261210",
       "nx": 55,
       "ny": 124,
-      "tempMin": 3.0,
+      "tempMin": 6.0,
       "tempMax": 7.0,
-      "diurnalRange": 4.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0,
-      "riskFactors": [
-        "고습",
-        "강수 가능성"
-      ],
-      "farmChecks": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
-        "우수 유입·배수로 확인",
-        "사료빈·사료 이송라인 누수 점검",
-        "출입구 소독시설과 차량 동선 확인"
-      ],
-      "top3": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
-      ]
-    },
-    {
-      "region": "서울특별시",
-      "forecastDate": "20261210",
-      "nx": 60,
-      "ny": 127,
-      "tempMin": 3.0,
-      "tempMax": 6.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0,
-      "riskFactors": [
-        "고습",
-        "강수 가능성"
-      ],
-      "farmChecks": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
-        "우수 유입·배수로 확인",
-        "사료빈·사료 이송라인 누수 점검",
-        "출입구 소독시설과 차량 동선 확인"
-      ],
-      "top3": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
-      ]
-    },
-    {
-      "region": "대전광역시",
-      "forecastDate": "20261210",
-      "nx": 67,
-      "ny": 100,
-      "tempMin": 4.0,
-      "tempMax": 7.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -149,9 +121,37 @@
       "forecastDate": "20261210",
       "nx": 102,
       "ny": 84,
-      "tempMin": 8.0,
+      "tempMin": 9.0,
       "tempMax": 11.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
+      "humidityMax": 90.0,
+      "rainProbabilityMax": 60.0,
+      "riskFactors": [
+        "고습",
+        "강수 가능성"
+      ],
+      "farmChecks": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
+      ],
+      "top3": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+      ]
+    },
+    {
+      "region": "대전광역시",
+      "forecastDate": "20261210",
+      "nx": 67,
+      "ny": 100,
+      "tempMin": 6.0,
+      "tempMax": 7.0,
+      "diurnalRange": 1.0,
       "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -177,10 +177,10 @@
       "forecastDate": "20261210",
       "nx": 66,
       "ny": 103,
-      "tempMin": 4.0,
+      "tempMin": 6.0,
       "tempMax": 7.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 95.0,
+      "diurnalRange": 1.0,
+      "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -208,7 +208,31 @@
       "tempMin": 7.0,
       "tempMax": 10.0,
       "diurnalRange": 3.0,
-      "humidityMax": 95.0,
+      "humidityMax": 80.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [
+        "고습"
+      ],
+      "farmChecks": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+      ],
+      "top3": [
+        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
+        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+      ]
+    },
+    {
+      "region": "강원특별자치도",
+      "forecastDate": "20261210",
+      "nx": 73,
+      "ny": 134,
+      "tempMin": 3.0,
+      "tempMax": 4.0,
+      "diurnalRange": 1.0,
+      "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -233,37 +257,9 @@
       "forecastDate": "20261210",
       "nx": 69,
       "ny": 107,
-      "tempMin": 4.0,
-      "tempMax": 8.0,
-      "diurnalRange": 4.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0,
-      "riskFactors": [
-        "고습",
-        "강수 가능성"
-      ],
-      "farmChecks": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
-        "우수 유입·배수로 확인",
-        "사료빈·사료 이송라인 누수 점검",
-        "출입구 소독시설과 차량 동선 확인"
-      ],
-      "top3": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
-      ]
-    },
-    {
-      "region": "충청남도",
-      "forecastDate": "20261210",
-      "nx": 68,
-      "ny": 100,
-      "tempMin": 4.0,
+      "tempMin": 6.0,
       "tempMax": 7.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 1.0,
       "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -289,9 +285,9 @@
       "forecastDate": "20261210",
       "nx": 60,
       "ny": 120,
-      "tempMin": 3.0,
+      "tempMin": 6.0,
       "tempMax": 7.0,
-      "diurnalRange": 4.0,
+      "diurnalRange": 1.0,
       "humidityMax": 95.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -313,13 +309,13 @@
       ]
     },
     {
-      "region": "강원특별자치도",
+      "region": "충청남도",
       "forecastDate": "20261210",
-      "nx": 73,
-      "ny": 134,
-      "tempMin": 2.0,
-      "tempMax": 5.0,
-      "diurnalRange": 3.0,
+      "nx": 68,
+      "ny": 100,
+      "tempMin": 6.0,
+      "tempMax": 7.0,
+      "diurnalRange": 1.0,
       "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -345,9 +341,9 @@
       "forecastDate": "20261210",
       "nx": 63,
       "ny": 89,
-      "tempMin": 6.0,
+      "tempMin": 7.0,
       "tempMax": 9.0,
-      "diurnalRange": 3.0,
+      "diurnalRange": 2.0,
       "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
@@ -397,26 +393,22 @@
       ]
     },
     {
-      "region": "경상남도",
+      "region": "전라남도",
       "forecastDate": "20261210",
-      "nx": 91,
-      "ny": 77,
+      "nx": 51,
+      "ny": 67,
       "tempMin": 7.0,
       "tempMax": 10.0,
       "diurnalRange": 3.0,
-      "humidityMax": 95.0,
-      "rainProbabilityMax": 60.0,
+      "humidityMax": 80.0,
+      "rainProbabilityMax": 30.0,
       "riskFactors": [
-        "고습",
-        "강수 가능성"
+        "고습"
       ],
       "farmChecks": [
         "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
         "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
-        "우수 유입·배수로 확인",
-        "사료빈·사료 이송라인 누수 점검",
-        "출입구 소독시설과 차량 동선 확인"
+        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
       ],
       "top3": [
         "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
@@ -425,14 +417,14 @@
       ]
     },
     {
-      "region": "전라남도",
+      "region": "경상남도",
       "forecastDate": "20261210",
-      "nx": 51,
-      "ny": 67,
+      "nx": 91,
+      "ny": 77,
       "tempMin": 7.0,
       "tempMax": 10.0,
       "diurnalRange": 3.0,
-      "humidityMax": 95.0,
+      "humidityMax": 90.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
         "고습",
@@ -460,24 +452,20 @@
       "tempMin": 10.0,
       "tempMax": 12.0,
       "diurnalRange": 2.0,
-      "humidityMax": 85.0,
+      "humidityMax": 75.0,
       "rainProbabilityMax": 60.0,
       "riskFactors": [
-        "고습",
         "강수 가능성"
       ],
       "farmChecks": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검",
         "우수 유입·배수로 확인",
         "사료빈·사료 이송라인 누수 점검",
         "출입구 소독시설과 차량 동선 확인"
       ],
       "top3": [
-        "바닥이 젖거나 결로가 보이면 누수·급수기와 최소환기를 순서대로 확인",
-        "사료 냄새·응결이 있으면 급이기와 빈 내부의 변질·곰팡이를 확인하고 오염 사료는 급여 중단",
-        "고습과 가스 냄새가 같이 나면 최소환기량과 팬 작동 상태를 우선 점검"
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
       ]
     }
   ],
