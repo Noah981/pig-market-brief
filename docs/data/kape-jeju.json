@@ -3,7 +3,76 @@
   "scope": "제주 돼지도체 등급별 경락가격",
   "date": "20261216",
   "skinYn": "Y",
-  "rows": [],
-  "status": "error",
-  "error": "timed out"
+  "rows": [
+    {
+      "gradeCode": "1",
+      "gradeName": "1+",
+      "totPrice": "5829",
+      "totCnt": "225",
+      "publicTotPrice": "5748",
+      "publicTotCnt": "210",
+      "blackTotPrice": "6986",
+      "blackTotCnt": "15"
+    },
+    {
+      "gradeCode": "2",
+      "gradeName": "1",
+      "totPrice": "5846",
+      "totCnt": "282",
+      "publicTotPrice": "5714",
+      "publicTotCnt": "244",
+      "blackTotPrice": "6725",
+      "blackTotCnt": "38"
+    },
+    {
+      "gradeCode": "3",
+      "gradeName": "2",
+      "totPrice": "5884",
+      "totCnt": "452",
+      "publicTotPrice": "5593",
+      "publicTotCnt": "299",
+      "blackTotPrice": "6491",
+      "blackTotCnt": "153"
+    },
+    {
+      "gradeCode": "E",
+      "gradeName": "등외",
+      "totPrice": "3409",
+      "totCnt": "23",
+      "publicTotPrice": "3245",
+      "publicTotCnt": "14",
+      "blackTotPrice": "3792",
+      "blackTotCnt": "9"
+    },
+    {
+      "gradeCode": "ST",
+      "gradeName": "E제외",
+      "totPrice": "5859",
+      "totCnt": "959",
+      "publicTotPrice": "5678",
+      "publicTotCnt": "753",
+      "blackTotPrice": "6577",
+      "blackTotCnt": "206"
+    },
+    {
+      "gradeCode": "SU",
+      "gradeName": "모돈",
+      "totPrice": "1358",
+      "totCnt": "3",
+      "publicTotCnt": "0",
+      "blackTotPrice": "1358",
+      "blackTotCnt": "3"
+    },
+    {
+      "gradeCode": "T",
+      "gradeName": "평균",
+      "totPrice": "5805",
+      "totCnt": "982",
+      "publicTotPrice": "5631",
+      "publicTotCnt": "767",
+      "blackTotPrice": "6487",
+      "blackTotCnt": "215"
+    }
+  ],
+  "status": "ok"
 }
