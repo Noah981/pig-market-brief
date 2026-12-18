@@ -1,20 +1,9 @@
 {
   "source": "기상청 단기예보 조회서비스",
   "baseDate": "20261218",
-  "baseTime": "0800",
-  "updatedAt": "2026-12-18T08:29:48.066954+09:00",
+  "baseTime": "1100",
+  "updatedAt": "2026-12-18T14:00:10.507693+09:00",
   "regions": [
-    {
-      "region": "대구광역시",
-      "forecastDate": "20261218",
-      "nx": 89,
-      "ny": 90,
-      "tempMin": 1.0,
-      "tempMax": 8.0,
-      "diurnalRange": 7.0,
-      "humidityMax": 80.0,
-      "rainProbabilityMax": 20.0
-    },
     {
       "region": "부산광역시",
       "forecastDate": "20261218",
@@ -23,7 +12,7 @@
       "tempMin": 5.0,
       "tempMax": 10.0,
       "diurnalRange": 5.0,
-      "humidityMax": 75.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -34,7 +23,7 @@
       "tempMin": -3.0,
       "tempMax": 3.0,
       "diurnalRange": 6.0,
-      "humidityMax": 65.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -45,7 +34,29 @@
       "tempMin": -3.0,
       "tempMax": 3.0,
       "diurnalRange": 6.0,
-      "humidityMax": 65.0,
+      "humidityMax": 55.0,
+      "rainProbabilityMax": 30.0
+    },
+    {
+      "region": "대구광역시",
+      "forecastDate": "20261218",
+      "nx": 89,
+      "ny": 90,
+      "tempMin": 1.0,
+      "tempMax": 8.0,
+      "diurnalRange": 7.0,
+      "humidityMax": 60.0,
+      "rainProbabilityMax": 20.0
+    },
+    {
+      "region": "울산광역시",
+      "forecastDate": "20261218",
+      "nx": 102,
+      "ny": 84,
+      "tempMin": 4.0,
+      "tempMax": 11.0,
+      "diurnalRange": 7.0,
+      "humidityMax": 55.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -56,29 +67,7 @@
       "tempMin": 2.0,
       "tempMax": 9.0,
       "diurnalRange": 7.0,
-      "humidityMax": 80.0,
-      "rainProbabilityMax": 30.0
-    },
-    {
-      "region": "울산광역시",
-      "forecastDate": "20261218",
-      "nx": 102,
-      "ny": 84,
-      "tempMin": 4.0,
-      "tempMax": 11.0,
-      "diurnalRange": 7.0,
-      "humidityMax": 75.0,
-      "rainProbabilityMax": 30.0
-    },
-    {
-      "region": "세종특별자치시",
-      "forecastDate": "20261218",
-      "nx": 66,
-      "ny": 103,
-      "tempMin": -1.0,
-      "tempMax": 4.0,
-      "diurnalRange": 5.0,
-      "humidityMax": 75.0,
+      "humidityMax": 70.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -89,7 +78,29 @@
       "tempMin": -2.0,
       "tempMax": 5.0,
       "diurnalRange": 7.0,
-      "humidityMax": 80.0,
+      "humidityMax": 65.0,
+      "rainProbabilityMax": 30.0
+    },
+    {
+      "region": "세종특별자치시",
+      "forecastDate": "20261218",
+      "nx": 66,
+      "ny": 103,
+      "tempMin": -1.0,
+      "tempMax": 4.0,
+      "diurnalRange": 5.0,
+      "humidityMax": 65.0,
+      "rainProbabilityMax": 30.0
+    },
+    {
+      "region": "충청남도",
+      "forecastDate": "20261218",
+      "nx": 68,
+      "ny": 100,
+      "tempMin": -1.0,
+      "tempMax": 5.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 65.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -100,7 +111,7 @@
       "tempMin": -2.0,
       "tempMax": 4.0,
       "diurnalRange": 6.0,
-      "humidityMax": 65.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -122,40 +133,7 @@
       "tempMin": -2.0,
       "tempMax": 4.0,
       "diurnalRange": 6.0,
-      "humidityMax": 70.0,
-      "rainProbabilityMax": 30.0
-    },
-    {
-      "region": "충청남도",
-      "forecastDate": "20261218",
-      "nx": 68,
-      "ny": 100,
-      "tempMin": -1.0,
-      "tempMax": 5.0,
-      "diurnalRange": 6.0,
-      "humidityMax": 80.0,
-      "rainProbabilityMax": 30.0
-    },
-    {
-      "region": "전북특별자치도",
-      "forecastDate": "20261218",
-      "nx": 63,
-      "ny": 89,
-      "tempMin": 1.0,
-      "tempMax": 7.0,
-      "diurnalRange": 6.0,
-      "humidityMax": 80.0,
-      "rainProbabilityMax": 30.0
-    },
-    {
-      "region": "경상남도",
-      "forecastDate": "20261218",
-      "nx": 91,
-      "ny": 77,
-      "tempMin": 3.0,
-      "tempMax": 10.0,
-      "diurnalRange": 7.0,
-      "humidityMax": 75.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 30.0
     },
     {
@@ -177,8 +155,30 @@
       "tempMin": 1.0,
       "tempMax": 8.0,
       "diurnalRange": 7.0,
-      "humidityMax": 80.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 20.0
+    },
+    {
+      "region": "경상남도",
+      "forecastDate": "20261218",
+      "nx": 91,
+      "ny": 77,
+      "tempMin": 3.0,
+      "tempMax": 10.0,
+      "diurnalRange": 7.0,
+      "humidityMax": 60.0,
+      "rainProbabilityMax": 30.0
+    },
+    {
+      "region": "전북특별자치도",
+      "forecastDate": "20261218",
+      "nx": 63,
+      "ny": 89,
+      "tempMin": 1.0,
+      "tempMax": 7.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 70.0,
+      "rainProbabilityMax": 30.0
     },
     {
       "region": "제주특별자치도",
