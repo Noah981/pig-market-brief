@@ -1,53 +1,17 @@
 {
-  "updatedAt": "2026-12-18T20:06:48.161795+09:00",
-  "generatedAt": "2026-12-18T20:07:43.420902+09:00",
+  "updatedAt": "2026-12-19T01:43:57.013492+09:00",
+  "generatedAt": "2026-12-19T01:44:53.426340+09:00",
   "scope": "대한민국 전역 · 제주 포함",
   "weatherSource": "기상청 단기예보 조회서비스",
   "regions": [
     {
-      "region": "부산광역시",
-      "forecastDate": "20261218",
-      "nx": 98,
-      "ny": 76,
-      "tempMin": 5.0,
-      "tempMax": 7.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 55.0,
-      "rainProbabilityMax": 20.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "대구광역시",
-      "forecastDate": "20261218",
-      "nx": 89,
-      "ny": 90,
-      "tempMin": 1.0,
-      "tempMax": 4.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 60.0,
-      "rainProbabilityMax": 20.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "서울특별시",
-      "forecastDate": "20261218",
-      "nx": 60,
-      "ny": 127,
-      "tempMin": -2.0,
-      "tempMax": 0.0,
-      "diurnalRange": 2.0,
+      "region": "인천광역시",
+      "forecastDate": "20261219",
+      "nx": 55,
+      "ny": 124,
+      "tempMin": -4.0,
+      "tempMax": 1.0,
+      "diurnalRange": 5.0,
       "humidityMax": 60.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
@@ -59,13 +23,85 @@
       ]
     },
     {
-      "region": "인천광역시",
-      "forecastDate": "20261218",
-      "nx": 55,
-      "ny": 124,
-      "tempMin": -2.0,
-      "tempMax": 0.0,
-      "diurnalRange": 2.0,
+      "region": "대구광역시",
+      "forecastDate": "20261219",
+      "nx": 89,
+      "ny": 90,
+      "tempMin": -1.0,
+      "tempMax": 6.0,
+      "diurnalRange": 7.0,
+      "humidityMax": 60.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "서울특별시",
+      "forecastDate": "20261219",
+      "nx": 60,
+      "ny": 127,
+      "tempMin": -4.0,
+      "tempMax": 2.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 55.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "부산광역시",
+      "forecastDate": "20261219",
+      "nx": 98,
+      "ny": 76,
+      "tempMin": 2.0,
+      "tempMax": 9.0,
+      "diurnalRange": 7.0,
+      "humidityMax": 45.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "세종특별자치시",
+      "forecastDate": "20261219",
+      "nx": 66,
+      "ny": 103,
+      "tempMin": -4.0,
+      "tempMax": 2.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 60.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "대전광역시",
+      "forecastDate": "20261219",
+      "nx": 67,
+      "ny": 100,
+      "tempMin": -3.0,
+      "tempMax": 3.0,
+      "diurnalRange": 6.0,
       "humidityMax": 60.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
@@ -78,120 +114,36 @@
     },
     {
       "region": "울산광역시",
-      "forecastDate": "20261218",
+      "forecastDate": "20261219",
       "nx": 102,
       "ny": 84,
-      "tempMin": 4.0,
-      "tempMax": 7.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 50.0,
-      "rainProbabilityMax": 20.0,
-      "riskFactors": [],
-      "farmChecks": [],
+      "tempMin": 2.0,
+      "tempMax": 10.0,
+      "diurnalRange": 8.0,
+      "humidityMax": 45.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [
+        "큰 일교차"
+      ],
+      "farmChecks": [
+        "환절기: 야간 최소환기·입기구를 확인하세요. 외풍이 느껴지면 입기 방향과 최소환기량부터 조정",
+        "기침이 늘면 돈사 온도·일교차·암모니아를 먼저 확인하고 지속되면 수의사에게 호흡기 검사를 의뢰",
+        "자돈이 뭉치면 보온구역 온도와 외풍을 확인하고 보온등·바닥 보온을 점검"
+      ],
       "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
+        "환절기: 야간 최소환기·입기구를 확인하세요. 외풍이 느껴지면 입기 방향과 최소환기량부터 조정",
+        "기침이 늘면 돈사 온도·일교차·암모니아를 먼저 확인하고 지속되면 수의사에게 호흡기 검사를 의뢰",
+        "자돈이 뭉치면 보온구역 온도와 외풍을 확인하고 보온등·바닥 보온을 점검"
       ]
     },
     {
       "region": "광주광역시",
-      "forecastDate": "20261218",
+      "forecastDate": "20261219",
       "nx": 58,
       "ny": 74,
-      "tempMin": 3.0,
-      "tempMax": 5.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "대전광역시",
-      "forecastDate": "20261218",
-      "nx": 67,
-      "ny": 100,
-      "tempMin": -1.0,
-      "tempMax": 2.0,
-      "diurnalRange": 3.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "세종특별자치시",
-      "forecastDate": "20261218",
-      "nx": 66,
-      "ny": 103,
       "tempMin": 0.0,
-      "tempMax": 1.0,
-      "diurnalRange": 1.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "충청남도",
-      "forecastDate": "20261218",
-      "nx": 68,
-      "ny": 100,
-      "tempMin": 0.0,
-      "tempMax": 2.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "충청북도",
-      "forecastDate": "20261218",
-      "nx": 69,
-      "ny": 107,
-      "tempMin": -1.0,
-      "tempMax": 1.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
-      "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
-      ]
-    },
-    {
-      "region": "경기도",
-      "forecastDate": "20261218",
-      "nx": 60,
-      "ny": 120,
-      "tempMin": -1.0,
-      "tempMax": 1.0,
-      "diurnalRange": 2.0,
+      "tempMax": 6.0,
+      "diurnalRange": 6.0,
       "humidityMax": 60.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
@@ -204,12 +156,36 @@
     },
     {
       "region": "강원특별자치도",
-      "forecastDate": "20261218",
+      "forecastDate": "20261219",
       "nx": 73,
       "ny": 134,
+      "tempMin": -5.0,
+      "tempMax": 3.0,
+      "diurnalRange": 8.0,
+      "humidityMax": 60.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [
+        "큰 일교차"
+      ],
+      "farmChecks": [
+        "환절기: 야간 최소환기·입기구를 확인하세요. 외풍이 느껴지면 입기 방향과 최소환기량부터 조정",
+        "기침이 늘면 돈사 온도·일교차·암모니아를 먼저 확인하고 지속되면 수의사에게 호흡기 검사를 의뢰",
+        "자돈이 뭉치면 보온구역 온도와 외풍을 확인하고 보온등·바닥 보온을 점검"
+      ],
+      "top3": [
+        "환절기: 야간 최소환기·입기구를 확인하세요. 외풍이 느껴지면 입기 방향과 최소환기량부터 조정",
+        "기침이 늘면 돈사 온도·일교차·암모니아를 먼저 확인하고 지속되면 수의사에게 호흡기 검사를 의뢰",
+        "자돈이 뭉치면 보온구역 온도와 외풍을 확인하고 보온등·바닥 보온을 점검"
+      ]
+    },
+    {
+      "region": "충청남도",
+      "forecastDate": "20261219",
+      "nx": 68,
+      "ny": 100,
       "tempMin": -3.0,
-      "tempMax": 0.0,
-      "diurnalRange": 3.0,
+      "tempMax": 3.0,
+      "diurnalRange": 6.0,
       "humidityMax": 60.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
@@ -221,14 +197,32 @@
       ]
     },
     {
-      "region": "전라남도",
-      "forecastDate": "20261218",
-      "nx": 51,
-      "ny": 67,
-      "tempMin": 3.0,
-      "tempMax": 5.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 70.0,
+      "region": "충청북도",
+      "forecastDate": "20261219",
+      "nx": 69,
+      "ny": 107,
+      "tempMin": -3.0,
+      "tempMax": 3.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 65.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "경기도",
+      "forecastDate": "20261219",
+      "nx": 60,
+      "ny": 120,
+      "tempMin": -3.0,
+      "tempMax": 2.0,
+      "diurnalRange": 5.0,
+      "humidityMax": 60.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
       "farmChecks": [],
@@ -240,14 +234,14 @@
     },
     {
       "region": "경상남도",
-      "forecastDate": "20261218",
+      "forecastDate": "20261219",
       "nx": 91,
       "ny": 77,
-      "tempMin": 4.0,
-      "tempMax": 6.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 60.0,
-      "rainProbabilityMax": 0.0,
+      "tempMin": 1.0,
+      "tempMax": 7.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 55.0,
+      "rainProbabilityMax": 30.0,
       "riskFactors": [],
       "farmChecks": [],
       "top3": [
@@ -257,14 +251,32 @@
       ]
     },
     {
-      "region": "제주특별자치도",
-      "forecastDate": "20261218",
-      "nx": 52,
-      "ny": 38,
-      "tempMin": 8.0,
-      "tempMax": 10.0,
-      "diurnalRange": 2.0,
-      "humidityMax": 75.0,
+      "region": "전북특별자치도",
+      "forecastDate": "20261219",
+      "nx": 63,
+      "ny": 89,
+      "tempMin": -2.0,
+      "tempMax": 4.0,
+      "diurnalRange": 6.0,
+      "humidityMax": 65.0,
+      "rainProbabilityMax": 30.0,
+      "riskFactors": [],
+      "farmChecks": [],
+      "top3": [
+        "급이기·급수기 청결 확인",
+        "환기 상태 확인",
+        "돈군 건강상태 관찰"
+      ]
+    },
+    {
+      "region": "전라남도",
+      "forecastDate": "20261219",
+      "nx": 51,
+      "ny": 67,
+      "tempMin": 0.0,
+      "tempMax": 5.0,
+      "diurnalRange": 5.0,
+      "humidityMax": 65.0,
       "rainProbabilityMax": 30.0,
       "riskFactors": [],
       "farmChecks": [],
@@ -276,14 +288,14 @@
     },
     {
       "region": "경상북도",
-      "forecastDate": "20261218",
+      "forecastDate": "20261219",
       "nx": 89,
       "ny": 91,
-      "tempMin": 2.0,
-      "tempMax": 4.0,
-      "diurnalRange": 2.0,
+      "tempMin": -1.0,
+      "tempMax": 6.0,
+      "diurnalRange": 7.0,
       "humidityMax": 55.0,
-      "rainProbabilityMax": 20.0,
+      "rainProbabilityMax": 30.0,
       "riskFactors": [],
       "farmChecks": [],
       "top3": [
@@ -293,21 +305,27 @@
       ]
     },
     {
-      "region": "전북특별자치도",
-      "forecastDate": "20261218",
-      "nx": 63,
-      "ny": 89,
-      "tempMin": 1.0,
-      "tempMax": 3.0,
+      "region": "제주특별자치도",
+      "forecastDate": "20261219",
+      "nx": 52,
+      "ny": 38,
+      "tempMin": 6.0,
+      "tempMax": 8.0,
       "diurnalRange": 2.0,
-      "humidityMax": 65.0,
-      "rainProbabilityMax": 30.0,
-      "riskFactors": [],
-      "farmChecks": [],
+      "humidityMax": 70.0,
+      "rainProbabilityMax": 60.0,
+      "riskFactors": [
+        "강수 가능성"
+      ],
+      "farmChecks": [
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
+      ],
       "top3": [
-        "급이기·급수기 청결 확인",
-        "환기 상태 확인",
-        "돈군 건강상태 관찰"
+        "우수 유입·배수로 확인",
+        "사료빈·사료 이송라인 누수 점검",
+        "출입구 소독시설과 차량 동선 확인"
       ]
     }
   ],
