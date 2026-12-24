@@ -703,6 +703,11 @@
       "date": "20261223",
       "price": 5500,
       "sourceType": "dabom-headline"
+    },
+    {
+      "date": "20261224",
+      "price": 5294,
+      "sourceType": "dabom-headline"
     }
   ]
 }
