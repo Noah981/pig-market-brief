@@ -6,23 +6,53 @@
   "rows": [
     {
       "gradeCode": "1",
-      "gradeName": "1+"
+      "gradeName": "1+",
+      "totPrice": "5674",
+      "totCnt": "289",
+      "publicTotPrice": "5533",
+      "publicTotCnt": "252",
+      "blackTotPrice": "6636",
+      "blackTotCnt": "37"
     },
     {
       "gradeCode": "2",
-      "gradeName": "1"
+      "gradeName": "1",
+      "totPrice": "5696",
+      "totCnt": "379",
+      "publicTotPrice": "5494",
+      "publicTotCnt": "304",
+      "blackTotPrice": "6541",
+      "blackTotCnt": "75"
     },
     {
       "gradeCode": "3",
-      "gradeName": "2"
+      "gradeName": "2",
+      "totPrice": "5755",
+      "totCnt": "612",
+      "publicTotPrice": "5400",
+      "publicTotCnt": "372",
+      "blackTotPrice": "6324",
+      "blackTotCnt": "240"
     },
     {
       "gradeCode": "E",
-      "gradeName": "등외"
+      "gradeName": "등외",
+      "totPrice": "3556",
+      "totCnt": "36",
+      "publicTotPrice": "3534",
+      "publicTotCnt": "28",
+      "blackTotPrice": "3628",
+      "blackTotCnt": "8"
     },
     {
       "gradeCode": "ST",
-      "gradeName": "E제외"
+      "gradeName": "E제외",
+      "totPrice": "5718",
+      "totCnt": "1280",
+      "publicTotPrice": "5469",
+      "publicTotCnt": "928",
+      "blackTotPrice": "6408",
+      "blackTotCnt": "352"
     },
     {
       "gradeCode": "SU",
@@ -30,7 +60,13 @@
     },
     {
       "gradeCode": "T",
-      "gradeName": "평균"
+      "gradeName": "평균",
+      "totPrice": "5672",
+      "totCnt": "1316",
+      "publicTotPrice": "5426",
+      "publicTotCnt": "956",
+      "blackTotPrice": "6357",
+      "blackTotCnt": "360"
     }
   ],
   "status": "ok"
